@@ -1,14 +1,19 @@
 {
  "username": "arshc0der",
- "followers": 7,
+ "followers": 8,
  "public_repos": 35,
- "stars": 101,
- "forks": 15,
+ "stars": 104,
+ "forks": 16,
  "languages": [
+  {
+   "name": "C++",
+   "color": "#f34b7d",
+   "size": 122833
+  },
   {
    "name": "Python",
    "color": "#3572A5",
-   "size": 66170
+   "size": 66183
   },
   {
    "name": "Jupyter Notebook",
@@ -19,11 +24,6 @@
    "name": "JavaScript",
    "color": "#f1e05a",
    "size": 22621
-  },
-  {
-   "name": "C++",
-   "color": "#f34b7d",
-   "size": 19482
   },
   {
    "name": "HTML",
@@ -41,12 +41,12 @@
    "size": 11446
   }
  ],
- "commits": 487,
+ "commits": 510,
  "prs": 17,
  "issues": 19,
  "reviews": 2,
- "contributions_total": 1299,
- "current_streak": 2,
+ "contributions_total": 1325,
+ "current_streak": 3,
  "longest_streak": 14,
  "calendar": [
   {
@@ -1403,11 +1403,11 @@
   },
   {
    "date": "2026-11-29",
-   "count": 1
+   "count": 2
   },
   {
    "date": "2026-11-30",
-   "count": 0
+   "count": 3
   },
   {
    "date": "2026-12-01",
@@ -1419,7 +1419,7 @@
   },
   {
    "date": "2026-12-03",
-   "count": 0
+   "count": 1
   },
   {
    "date": "2026-12-04",
@@ -1427,15 +1427,15 @@
   },
   {
    "date": "2026-12-05",
-   "count": 0
+   "count": 9
   },
   {
    "date": "2026-12-06",
-   "count": 0
+   "count": 11
   },
   {
    "date": "2026-12-07",
-   "count": 0
+   "count": 1
   },
   {
    "date": "2026-12-08",
@@ -1534,7 +1534,6 @@
    "count": 0
   }
  ],
- "generated_at": "2026-11-29T07:20:15+00:00",
- "created_at": "",
+ "generated_at": "2026-12-08T11:39:41+00:00",
  "synced": true
 }
